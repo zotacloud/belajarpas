@@ -1,36 +1,216 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BelajarPas
+
+BelajarPas is an interactive web application designed to help
+students explore their learning preferences through a simple
+eight-question quiz and personalized learning recommendations.
+
+## Live Demo
+
+https://belajarpas-alpha.vercel.app
+
+## Project Overview
+
+BelajarPas was developed as a functional prototype for an
+AI Product & Web Developer technical assessment.
+
+The application provides an interactive experience where users
+can explore their learning preferences across three categories:
+
+- Visual
+- Auditory
+- Kinesthetic
+
+The results are based on user responses and are intended
+for self-reflection rather than psychological diagnosis.
+
+## Key Features
+
+- Responsive and modern landing page
+- Interactive eight-question quiz
+- Quiz progress indicator
+- Previous and next question navigation
+- Automatic learning preference scoring
+- Multiple dominant preference handling (tie scores)
+- Lead form with input validation
+- Personalized learning recommendations
+- Answer distribution visualization
+- Quiz restart functionality
+- Marketing event tracking simulation
+- UTM parameter persistence using sessionStorage
+- Responsive layouts for mobile, tablet, and desktop
+
+## Tech Stack
+
+| Technology    | Purpose                           |
+| ------------- | --------------------------------- |
+| Next.js       | Web application framework         |
+| React         | User interface development        |
+| TypeScript    | Type-safe application development |
+| Tailwind CSS  | Styling and responsive design     |
+| Framer Motion | Animations and transitions        |
+| Lucide React  | User interface icons              |
+| Git & GitHub  | Version control                   |
+| Vercel        | Application deployment            |
+| ChatGPT       | AI-assisted development           |
+
+## User Flow
+
+1. Visit the landing page.
+2. Click the quiz call-to-action button.
+3. Answer eight interactive questions.
+4. Complete the simulated lead form.
+5. View learning preference results.
+6. Explore personalized learning recommendations.
+7. Restart the quiz or return to the landing page.
+
+## Scoring System
+
+Each answer represents one learning preference category.
+
+The application calculates the total score for each category
+and identifies the highest-scoring preference.
+
+When multiple categories have the same highest score,
+the application displays a combined learning preference result.
+
+The displayed percentages represent the distribution of
+selected answers, not a measurement of learning ability.
+
+## Marketing Tracking Simulation
+
+The application includes a client-side tracking simulation
+that logs marketing events to the browser console.
+
+| Event        | Trigger                           |
+| ------------ | --------------------------------- |
+| PageView     | Landing page is visited           |
+| ViewContent  | Quiz page is opened               |
+| StartQuiz    | First answer is selected          |
+| CompleteQuiz | All eight questions are completed |
+| Lead         | Valid lead form is submitted      |
+| ViewResult   | Quiz result is displayed          |
+
+The tracking system preserves UTM parameters throughout
+the user journey using sessionStorage.
+
+### UTM Campaign Examples
+
+Instagram Ads:
+
+https://belajarpas-alpha.vercel.app/?utm_source=instagram&utm_medium=paid_social&utm_campaign=belajarpas
+
+Facebook Ads:
+
+https://belajarpas-alpha.vercel.app/?utm_source=facebook&utm_medium=paid_social&utm_campaign=belajarpas
+
+WhatsApp:
+
+https://belajarpas-alpha.vercel.app/?utm_source=whatsapp&utm_medium=messaging&utm_campaign=belajarpas
+
+This implementation is a tracking simulation.
+It is not connected to an actual Meta Pixel or external
+analytics service.
+
+## Project Structure
+
+```text
+src/
+├── app/
+│   ├── quiz/
+│   │   └── page.tsx
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── components/
+│   ├── landing/
+│   ├── quiz/
+│   └── tracking/
+├── data/
+│   ├── learningStyles.ts
+│   └── questions.ts
+├── lib/
+│   ├── scoring.ts
+│   └── tracking.ts
+└── types/
+    └── quiz.ts
+```
 
 ## Getting Started
 
-First, run the development server:
+Clone the repository:
+
+```bash
+git clone https://github.com/zotacloud/belajarpas.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd belajarpas
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## Code Quality Checks
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npx tsc --noEmit
+npx eslint .
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## AI-Assisted Development
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+ChatGPT was used throughout the development process
+to assist with:
 
-## Deploy on Vercel
+- Project planning and architecture
+- UI/UX design and component development
+- Quiz logic and scoring implementation
+- Form validation
+- Marketing tracking simulation
+- Debugging and troubleshooting
+- Deployment preparation
+- Technical documentation
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The development process was conducted iteratively,
+with manual implementation, browser testing,
+and feedback during each development stage.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Privacy and Limitations
+
+- This application is a functional prototype.
+- No database or authentication system is implemented.
+- The lead form is intended for dummy data only.
+- Personal information is not sent to an external server.
+- Marketing events are simulated through browser console logs.
+- Learning preference results are not scientifically
+  validated psychological assessments.
+
+## Developer
+
+Muhammad Tauhid Ma'rifatullah
+
+GitHub: https://github.com/zotacloud
+
+## Project Status
+
+Functional prototype deployed on Vercel.
