@@ -15,7 +15,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "BelajarPas — Kenali Cara Belajarmu",
+  title: "BelajarPas - Kenali Cara Belajarmu",
   description:
     "Kenali preferensi belajarmu melalui 8 pertanyaan sederhana dan temukan tips belajar yang bisa kamu coba.",
   applicationName: "BelajarPas",
